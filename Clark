@@ -1,0 +1,118 @@
+Video Game Genre Quiz
+Author: [Jontorian Clark]
+Based on your answers we will determine which video game best fits your Description
+
+Initialize point counters for each genre
+action_points = 0
+rpg_points = 0
+simulation_points = 0
+puzzle_points = 0
+
+print(" Welcome to the Video Game Genre Quiz! ")
+user_name = input("What's your name? ")
+print(f"\nHi {user_name}! Let's find out what kind of gamer you are!\n")
+
+Question 1
+print("1) What do you enjoy most when playing games?")
+print("1 - Fast-paced action and excitement")
+print("2 - Deep stories and character development")
+print("3 - Building, designing, or creating things")
+print("4 - Solving puzzles or challenges that make you think")
+answer = input("Enter 1, 2, 3, or 4: ")
+
+if answer == "1":
+    action_points += 1
+    print("Nice! You love the thrill of Action games.\n")
+elif answer == "2":
+    rpg_points += 1
+    print("You enjoy immersive stories — sounds like an RPG fan!\n")
+elif answer == "3":
+    simulation_points += 1
+    print("Creative and hands-on! You might love Simulation games.\n")
+elif answer == "4":
+    puzzle_points += 1
+    print("Logical thinker! Puzzle or Strategy games fit you.\n")
+
+ Question 2
+print("2) How do you prefer to play?")
+print("1 - Solo — I like to go at my own pace")
+print("2 - With friends or online players")
+print("3 - Either — depends on the game")
+print("4 - I like competing against others")
+answer = input("Enter 1, 2, 3, or 4: ")
+
+if answer == "1":
+    rpg_points += 1
+elif answer == "2":
+    action_points += 1
+elif answer == "3":
+    simulation_points += 1
+elif answer == "4":
+    puzzle_points += 1
+
+Question 3
+print("3) What kind of challenge sounds most fun?")
+print("1 - Dodging enemies and quick reactions")
+print("2 - Strategically planning and managing resources")
+print("3 - Exploring worlds and making choices that matter")
+print("4 - Finding clues and solving mysteries")
+answer = input("Enter 1, 2, 3, or 4: ")
+
+if answer == "1":
+    action_points += 1
+elif answer == "2":
+    puzzle_points += 1
+elif answer == "3":
+    rpg_points += 1
+elif answer == "4":
+    puzzle_points += 1
+
+Question 4
+print("4) Which setting sounds most appealing to you?")
+print("1 - A futuristic battlefield or arena")
+print("2 - A fantasy world full of magic and adventure")
+print("3 - A realistic environment (like a farm, city, or life sim)")
+print("4 - A mysterious place where I can use logic to progress")
+answer = input("Enter 1, 2, 3, or 4: ")
+
+if answer == "1":
+    action_points += 1
+elif answer == "2":
+    rpg_points += 1
+elif answer == "3":
+    simulation_points += 1
+elif answer == "4":
+    puzzle_points += 1
+
+Question 5
+print("5) How do you usually feel after finishing a game?")
+print("1 - Pumped up and ready for more")
+print("2 - Emotionally invested in the story")
+print("3 - Proud of what I built or achieved")
+print("4 - Satisfied that I figured out every puzzle")
+answer = input("Enter 1, 2, 3, or 4: ")
+
+if answer == "1":
+    action_points += 1
+elif answer == "2":
+    rpg_points += 1
+elif answer == "3":
+    simulation_points += 1
+elif answer == "4":
+    puzzle_points += 1
+
+ Recommendation logic
+print("\nBased on your answers, we recommend the game:")
+
+if action_points > rpg_points and action_points > simulation_points and action_points > puzzle_points:
+    print(f"{user_name}, you're an Action gamer!  You love fast-paced excitement and challenges.")
+elif rpg_points > action_points and rpg_points > simulation_points and rpg_points > puzzle_points:
+    print(f"{user_name}, you're an RPG gamer!  You enjoy deep stories and exploring new worlds.")
+elif simulation_points > action_points and simulation_points > rpg_points and simulation_points > puzzle_points:
+    print(f"{user_name}, you're a Simulation gamer!  You like creativity, design, and freedom to build.")
+elif puzzle_points > action_points and puzzle_points > rpg_points and puzzle_points > simulation_points:
+    print(f"{user_name}, you're a Puzzle gamer!  You enjoy logic, problem-solving, and strategy.")
+else:
+    print(f"{user_name}, you have mixed gaming tastes!  You enjoy elements from multiple genres.")
+
+print("\nThanks for taking the quiz! Happy gaming!") 
